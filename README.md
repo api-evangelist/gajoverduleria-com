@@ -1,4 +1,4 @@
-# Gajo API docs
+# Gajo Verdulería
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gajo API docs is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://gajoverduleria.com/
+Gajo Verdulería is an online grocery service based in Mendoza, Argentina, offering fresh fruits and vegetables delivered to homes across the region. The platform provides a catalog of seasonal produce, detailed product pages, and a shopping experience tailored for local customers. It emphasizes quality, local sourcing, and convenient home delivery.
+
+**Areas:** Company
+
+## Gajo Verdulería on APIs.io
+
+Everything profiled for Gajo Verdulería is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gajoverduleria-com/](https://apis.io/providers/gajoverduleria-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Gajo Verdulería Agent API](https://apis.io/apis/gajoverduleria-com/gajoverduleria-com-agent-api/) — The Agent API from Gajo Verdulería, for agent.
+- [Gajo Verdulería Checkout API](https://apis.io/apis/gajoverduleria-com/gajoverduleria-com-checkout-api/) — The Checkout API from Gajo Verdulería, for checkout.
+- [Gajo Verdulería Sandbox API](https://apis.io/apis/gajoverduleria-com/gajoverduleria-com-sandbox-api/) — The Sandbox API from Gajo Verdulería, for sandbox.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Gajo Verdulería Agentic Access](https://apis.io/agentic-access/gajoverduleria-com/gajoverduleria-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Gajo Verdulería API Rules](https://apis.io/rules/gajoverduleria-com/gajoverduleria-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Gajo Verdulería Authentication](https://apis.io/security/gajoverduleria-com/gajoverduleria-com-authentication/)
+- [Gajo Verdulería Domain Security](https://apis.io/security/gajoverduleria-com/gajoverduleria-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Gajo Verdulería Scopes](https://apis.io/scopes/gajoverduleria-com/gajoverduleria-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Gajo Verdulería Plans Pricing](https://apis.io/plans/gajoverduleria-com/gajoverduleria-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gajoverduleria.com/)
+- [Documentation](https://www.gajoverduleria.com/)
+- [API reference](https://www.gajoverduleria.com/openapi.json)
+- [Pricing](https://www.gajoverduleria.com/pricing.md)
+- [Privacy policy](https://www.gajoverduleria.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 45.9** — developing · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 50.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 51.2 |
+| Access clarity | 32.3 |
+
+**Agent readiness 56.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 24.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gajoverduleria-com/](https://apis.io/providers/gajoverduleria-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Gajo Verdulería: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gajoverduleria-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
